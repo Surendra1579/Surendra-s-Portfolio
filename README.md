@@ -1,0 +1,1 @@
+A personal portfolio showcasing my skills, projects, certifications, and achievements in Artificial Intelligence, Machine Learning, Python, Java, and Full-Stack Development. This portfolio highlights my technical journey, hands-on projects, and passion for building innovative and practical software solutions.
